@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Madrasa website demo</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A demo of a madrasa website with made-up people. Not the official site of any masjid.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Madrasa website demo">
+<meta property="og:description" content="A demo with made-up people. Look inside as a parent, teacher or head teacher.">
+<meta name="theme-color" content="#1b3a93">
+<link rel="manifest" href="app.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Madrasa">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=El+Messiri:wght@500;600;700&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="proto" data-demo hidden><p>Demo with made-up people, not the masjid's official site. Please don't enter real details.</p><div id="who" role="group" aria-label="See it as" hidden></div></div>
+<header>
+  <a class="brand" href="#home"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2l6.4 6.6L39.600 8.400l-.2 9.200L46 24l-6.600 6.400.2 9.200-9.200-.2L24 46l-6.400-6.600-9.200.2.2-9.200L2 24l6.600-6.400-.2-9.200 9.200.2z" fill="var(--teal-f)"/><path d="M15 37V23c0-6 6-8 9-12 3 4 9 6 9 12v14z" fill="#fff"/><path d="M20 37v-9c0-3 3-4 4-6 1 2 4 3 4 6v9z" fill="var(--acc-f)"/></svg><span data-cfg="name">Masjid Umar</span> <small>Madrasa</small></a>
+  <select id="lang" data-act="lang" data-raw aria-label="Language"><option value="en">English</option><option value="ur" lang="ur">اردو</option><option value="ps" lang="ps">پښتو</option><option value="fa" lang="fa-AF">دری</option><option value="ar">العربية</option></select>
+  <nav aria-label="Main" id="nav"></nav>
+</header>
+<main id="main" tabindex="-1">
+
+<div data-page="home">
+  <section class="hero field">
+    <div>
+      <h1 data-cfg="title">Masjid Umar Madrasa</h1>
+      <p class="lead" data-cfg="hero">Qur'an, Islamic studies and good character for children in Scotstoun, from age 6 until they graduate.</p>
+      <div data-demo hidden><p class="look">Look inside as a</p><p class="row"><button class="btn hot" data-act="visit" data-v="parent@demo">Parent</button><button class="btn hot" data-act="visit" data-v="juz@demo">Teacher</button><button class="btn hot" data-act="visit" data-v="head@demo">Head teacher</button></p></div>
+      <p class="row" id="herolive"><a class="btn hot" href="#family">Register a child</a><a class="btn ghost" href="#login" id="herologin">Sign in</a></p>
+      <blockquote><p lang="ar" dir="rtl">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</p><p>“The best of you are those who learn the Qur'an and teach it.” <cite>Bukhari</cite></p></blockquote>
+    </div>
+    <svg id="scene" viewBox="0 0 520 600" role="img" aria-label="A tiled arch opening onto the Clyde at dusk, with a masjid, tenements and a shipyard crane"></svg>
+  </section>
+
+  <section class="prayer" id="prayersec" aria-label="Prayer times" hidden>
+    <h2>Prayer times</h2>
+    <ol id="prayers"></ol>
+    <p class="small" id="prayernote"></p>
+  </section>
+
+  <section class="wrap">
+    <h2>One place for the whole madrasa</h2>
+    <p class="lead">What the teacher records is what the family sees, the same evening.</p>
+    <div class="doors" id="doors"></div>
+  </section>
+
+  <section class="field path" id="path">
+    <h2>From first letter to graduation</h2>
+    <ol id="steps"></ol>
+  </section>
+
+  <section class="wrap" id="classes">
+    <h2>Classes</h2>
+    <p>Weekday evenings. Boys and girls are taught separately.</p>
+    <table class="stack"><thead><tr><th>Class</th><th>Ages</th><th>What they learn</th><th>Teacher</th><th>Time</th></tr></thead><tbody id="classrows"></tbody></table>
+    <p class="row"><a class="btn" href="#family">Register a child</a></p>
+  </section>
+
+  <section class="tealband" id="khidmah">
+    <h2 data-cfg="good">Good for Scotstoun</h2>
+    <p class="lead">Pupils find ways to help their neighbours, and lead the work themselves.</p>
+    <ol class="four">
+      <li><h3>A pupil has an idea</h3><p>Who needs help, and what could we do? The family sends it in.</p></li>
+      <li><h3>A teacher makes it safe</h3><p>The teacher sets the date and place, and which adult is in charge.</p></li>
+      <li><h3>Families join</h3><p>Parents give permission with one tap.</p></li>
+      <li><h3>The pupil leads</h3><p>They tick off each step, and everyone reads what was done.</p></li>
+    </ol>
+    <p data-demo hidden><button class="btn" data-act="visit" data-v="parent@demo" data-m="projects">See the projects</button></p>
+  </section>
+
+  <section class="wrap" id="questions">
+    <h2>Questions parents ask</h2>
+    <details open><summary>What will my child learn?</summary><p>Qur'an with tajweed, fiqh, Islamic studies and duas. Boys and girls are taught separately.</p></details>
+    <details><summary>How do I hear about my child's day?</summary><p>The teacher sends a short message after class saying whether your child was on time, what they learned and what to practise. You can read it in English, Urdu, Pashto, Dari or Arabic.</p></details>
+    <details><summary>Do I need an app or a password?</summary><p>There is no app to install. You make a free account with your email address and a password, and you can only see your own children.</p></details>
+    <details><summary>Where is the madrasa?</summary><p data-cfg="where">At Masjid Umar, 27-29 Burnham Road, Scotstoun, Glasgow G14 0XA.</p></details>
+  </section>
+</div>
+
+<div data-page="login" class="wrap narrow" hidden><div id="v-login"></div></div>
+<div data-page="learn" class="wrap" hidden><h1>Practise at home</h1><p class="lead">Five minutes a day is plenty.</p><div id="v-learn"></div></div>
+<div data-page="family" class="wrap" hidden><div id="v-family"></div></div>
+<div data-page="class" class="wrap" hidden><div id="v-class"></div></div>
+<div data-page="office" class="wrap" hidden><div id="v-office"></div></div>
+<div data-page="screen" class="" hidden><div id="v-screen"></div></div>
+<div data-page="setup" class="wrap" hidden><div id="v-setup"></div></div>
+<div data-page="privacy" class="wrap narrow" hidden><h1>How we look after your details</h1><div id="v-privacy"></div></div>
+</main>
+
+<footer class="field">
+  <div><h2 data-cfg="full">Masjid Umar, Islamic Centre Scotstoun</h2><address id="address"></address></div>
+  <nav aria-label="More"><a href="#family">Register a child</a><a href="#learn">Practise at home</a><a href="#login">Sign in</a><a href="#privacy">Privacy</a></nav>
+  <div data-demo hidden><p>This is a demo. What you do here is forgotten when you reload the page.</p><p><a href="#setup">Use it for another madrasa</a></p></div>
+</footer>
+<dialog id="dlg" aria-label="Pupil details"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="quran-index.js"></script>
+<script src="surahs.js"></script>
+<script src="data.js"></script>
+<script src="demo.js"></script>
+<script src="lang.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
